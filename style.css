@@ -1,0 +1,40 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-size: 24px;
+}
+
+body{
+  background-image: url(assets/background-image.png);
+  background-size: cover;
+}
+#page{
+  box-sizing: border-box;
+  width: 850px;
+  padding: 48px;
+  background-color: #f8f9fa;
+  border-radius: 24px;
+  margin: 48px auto;
+}
+h1{
+  font-size: 64px;
+  text-align: center;
+  color: #004d40; 
+  font-family: "DM Serif Text","serif";
+}
+img{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 650px;
+  border-radius: 16px;
+  align-content: center;
+}
+p{
+ color: #343a40 ;
+ line-height: 1.6;
+ font-family: "Lato", "sans-serif";
+}
+h2,h3{
+  color: #0077b6;
+}
